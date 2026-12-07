@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Seminarul 3</string>
+    <string name="hint_introdu_text">Introdu textul aici</string>
+    <string name="text_switch_confirmare">Confirmare activare</string>
+    <string name="text_buton">Actualizeaza text</string>
+    <string name="text_initial">Textul va aparea aici</string>
+    <string name="toast_confirmare">Textul a fost actualizat</string>
+    <string name="eroare_camp_gol">Campul nu poate fi gol</string>
+</resources>

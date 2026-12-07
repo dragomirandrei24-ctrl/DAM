@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Seminarul 2</string>
+    <string name="deschide_activitate_2">Deschide Activitatea 2</string>
+    <string name="deschide_activitate_3">Deschide Activitatea 3</string>
+    <string name="mesaj_implicit">Mesaj implicit</string>
+    <string name="inapoi">Inapoi</string>
+    <string name="introdu_mesaj">Introdu mesajul</string>
+    <string name="trimite_si_inchide">Trimite si inchide</string>
+</resources>

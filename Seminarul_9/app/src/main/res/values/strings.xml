@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Seminarul 9</string>
+    <string name="hint_url">URL endpoint JSON sau XML</string>
+    <string name="url_implicit">https://dam2026.free.beeceptor.com/motociclete</string>
+    <string name="btn_descarca">Descarca si afiseaza</string>
+    <string name="eroare_url">Introduceti un URL valid</string>
+</resources>

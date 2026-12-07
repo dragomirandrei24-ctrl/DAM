@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Seminarul 4</string>
+    <string name="adauga_obiect">Adauga obiect</string>
+    <string name="niciun_obiect">Niciun obiect adaugat</string>
+    <string name="model_trotineta">Model trotineta</string>
+    <string name="autonomie_km">Autonomie (km)</string>
+    <string name="este_pliabila">Pliabila</string>
+    <string name="tip_frana">Tip frana</string>
+    <string name="frana_disc">Pe disc</string>
+    <string name="frana_electrica">Electrica</string>
+    <string name="categorie">Categorie</string>
+    <string name="rating">Rating</string>
+    <string name="dotari_extra">Dotari extra</string>
+    <string name="dotare_lumini">Lumini LED</string>
+    <string name="dotare_suport">Suport telefon</string>
+    <string name="dotare_casca">Casca inclusa</string>
+    <string name="salveaza">Salveaza</string>
+    <string name="eroare_date">Completati modelul si autonomia</string>
+</resources>

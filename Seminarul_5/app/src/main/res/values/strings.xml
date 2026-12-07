@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Seminarul 5</string>
+    <string name="adauga_produs">Adauga produs</string>
+    <string name="denumire_produs">Denumire produs</string>
+    <string name="cantitate_produs">Cantitate</string>
+    <string name="disponibil_stoc">Disponibil in stoc</string>
+    <string name="categorie_produs">Categorie</string>
+    <string name="data_expirare">Data de expirare</string>
+    <string name="salveaza_produs">Salveaza</string>
+    <string name="eroare_campuri">Completati denumirea si cantitatea</string>
+    <string name="titlu_stergere">Confirmare stergere</string>
+    <string name="mesaj_stergere">Doriti sa stergeti acest element?</string>
+    <string name="da">Da</string>
+    <string name="nu">Nu</string>
+    <string name="inapoi">Inapoi</string>
+</resources>

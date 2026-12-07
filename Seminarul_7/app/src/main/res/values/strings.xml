@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Seminarul 7</string>
+    <string name="text_initial">Textul descarcat va aparea aici</string>
+    <string name="btn_descarca">Descarca text si imagine</string>
+</resources>

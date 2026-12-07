@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Seminarul_6" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Seminarul_6" parent="Base.Theme.Seminarul_6" />
+</resources>
